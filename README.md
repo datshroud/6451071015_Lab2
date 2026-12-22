@@ -6,7 +6,13 @@ Mỗi tệp là một bài hoặc một câu theo mẫu nộp. Các ô chuẩn b
 
 Dùng Python 3.12 và cài các gói bằng lệnh **python -m pip install -r requirements.txt**. Chọn đúng môi trường Python trong Jupyter.
 
-Dữ liệu gồm Adult, Red Wine Quality, Heart Disease, Mushroom, Digits và ảnh chữ số viết tay theo tài liệu thực hành. Cây entropy tương ứng cách triển khai ID3 trong đề. Đồ thị minh họa các mức đầu của cây đã huấn luyện đầy đủ.
+## Dữ liệu thực hành
+
+Nguồn từ mục [Tài liệu thực hành trên LMS](https://lmsutc2.pro.vn/mod/folder/view.php?id=1131) của giảng viên. Tệp SHA256SUMS.txt ghi mã kiểm tra các tệp trong thư mục data.
+
+Tám tệp buổi 2 gồm năm CSV, tệp Link dataset bài 7.txt và hai ảnh chữ viết tay. Hai ảnh trùng tên được phân biệt bằng hậu tố (1). Bản ảnh trong kho đã bỏ siêu dữ liệu máy ảnh và giữ nguyên điểm ảnh. Cây dùng entropy theo hướng dẫn ID3 của đề, hình minh họa các nhánh đầu tiên của cây đã học đầy đủ. Bài 7 chạy Digits theo ví dụ trong đề và MNIST từ liên kết riêng của giảng viên.
+
+Bốn tệp trong data/mnist lấy từ [CVDF](https://github.com/cvdfoundation/mnist) theo Link dataset bài 7.txt của giảng viên. Hàm doc_mnist trong mnist_cvdf.py đọc ảnh và nhãn trực tiếp từ định dạng IDX nén gzip. 
 
 ## Bài 2 • Adult Income
 
